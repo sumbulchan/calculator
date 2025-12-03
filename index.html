@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalkulator Sederhana</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator">
+    <input type="text" id="display" disabled>
+    <div class="buttons">
+      <button onclick="clearDisplay()" style="background: white; color: black;">C</button>
+      <button onclick="deleteChar()" style="background: white; color: black;">⌫</button>
+      <button onclick="appendValue('%')" style="background: white; color: black;">%</button>
+      <button onclick="appendValue('/')" style="background: white; color: black;">÷</button>
+
+      <button onclick="appendValue('7')" style="background: white; color: black;">7</button>
+      <button onclick="appendValue('8')" style="background: white; color: black;">8</button>
+      <button onclick="appendValue('9')" style="background: white; color: black;">9</button>
+      <button onclick="appendValue('*')" style="background: white; color: black;">×</button>
+
+      <button onclick="appendValue('4')" style="background: white; color: black;">4</button>
+      <button onclick="appendValue('5')" style="background: white; color: black;">5</button>
+      <button onclick="appendValue('6')" style="background: white; color: black;">6</button>
+      <button onclick="appendValue('-')" style="background: white; color: black;">−</button>
+
+      <button onclick="appendValue('1')" style="background: white; color: black;">1</button>
+      <button onclick="appendValue('2')" style="background: white; color: black;">2</button>
+      <button onclick="appendValue('3')" style="background: white; color: black;">3</button>
+      <button onclick="appendValue('+')" style="background: white; color: black;">+</button>
+
+      <button onclick="appendValue('0')" style="background: white; color: black;">0</button>
+      <button onclick="appendValue('.')" style="background: white; color: black;">.</button>
+      <button class="equal" onclick="calculate()" style="background: white; color: black;">=</button>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
